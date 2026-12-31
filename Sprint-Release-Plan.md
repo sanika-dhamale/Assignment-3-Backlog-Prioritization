@@ -16,9 +16,9 @@ Features:
 Student Registration
 Student Login
 View Available Courses
-Enroll in Courses
+Instructor Create Courses
 
-Goal: Develop the basic student access and course enrollment functionality.
+Goal: Develop basic student access and course browsing functionality.
 
 Sprint 2
 
@@ -26,16 +26,21 @@ Duration: 2 Weeks
 
 Features:
 
-Watch Video Lessons
-Upload Courses
+Enroll in Courses
+Access Learning Materials
+Upload Study Materials
 Track Learning Progress
-View Enrolled Students
 Testing and Bug Fixes
 
-Goal: Complete the learning features and prepare the initial release.
+Goal: Complete essential learning features and prepare the MVP release.
 
 Release Plan
 
-Release 1: Online Learning Management System Basic Version.
+Release 1: Online Learning Management System – Basic Version.
 
-The release will provide essential student registration, login, course viewing, enrollment, and learning functionality.
+The release will provide student registration, login, course viewing, enrollment, learning materials access, and basic instructor functionality.
+
+Conclusion
+
+The two-sprint release plan helps deliver the MVP in a structured and efficient way using Agile methodology.
+
